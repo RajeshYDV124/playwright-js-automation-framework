@@ -30,7 +30,7 @@
   "author": "Rajeshsinh Yadav",
   "license": "MIT",
   "devDependencies": {
-    "@playwright/test": "^1.52.0",
+    "@playwright/test": "1.66.1",
     "cross-env": "^7.0.3"
   }
 }
