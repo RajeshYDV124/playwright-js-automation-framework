@@ -20,12 +20,15 @@ jobs:
   playwright-tests:
     timeout-minutes: 30
     runs-on: ubuntu-latest
-    container:
-      image: mcr.microsoft.com/playwright:v1.66.1-noble
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
 
       - name: Install dependencies
         run: |
@@ -34,6 +37,9 @@ jobs:
           else
             npm install
           fi
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
 
       - name: Run Playwright test suite
         env:
