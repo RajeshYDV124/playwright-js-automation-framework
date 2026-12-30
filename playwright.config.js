@@ -16,6 +16,7 @@ module.exports = defineConfig({
 
   use: {
     baseURL: envConfig.uiBaseUrl,
+    headless: !!process.env.CI,
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
