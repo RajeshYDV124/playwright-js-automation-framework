@@ -1,0 +1,36 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "loginScenarios": [
+    {
+      "caseName": "valid standard user logs in successfully",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expectedSuccess": true,
+      "expectedError": ""
+    },
+    {
+      "caseName": "locked out user sees access restriction error",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedSuccess": false,
+      "expectedError": "Sorry, this user has been locked out."
+    },
+    {
+      "caseName": "invalid password returns credential mismatch error",
+      "username": "standard_user",
+      "password": "wrong_password",
+      "expectedSuccess": false,
+      "expectedError": "Username and password do not match any user in this service"
+    },
+    {
+      "caseName": "empty username displays required field error",
+      "username": "",
+      "password": "secret_sauce",
+      "expectedSuccess": false,
+      "expectedError": "Username is required"
+    }
+  ]
+}

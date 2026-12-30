@@ -1,0 +1,11 @@
+{
+  "customer": {
+    "firstName": "Rajesh",
+    "lastName": "Yadav",
+    "postalCode": "382010"
+  },
+  "products": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "playwright-js-automation-framework",
+  "version": "1.0.0",
+  "description": "End-to-end UI, REST API, and Network Mocking automation framework built with Playwright (JavaScript), Page Object Model, custom fixtures, Docker, and GitHub Actions CI.",
+  "scripts": {
+    "test": "playwright test",
+    "test:dev": "cross-env TEST_ENV=dev playwright test",
+    "test:stage": "cross-env TEST_ENV=stage playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:integration": "playwright test tests/integration",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project=mobile-chrome --project=mobile-safari",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "javascript",
+    "qa-automation",
+    "page-object-model",
+    "api-testing",
+    "ci-cd",
+    "docker",
+    "playwright-mcp"
+  ],
+  "author": "Rajeshsinh Yadav",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "cross-env": "^7.0.3"
+  }
+}
