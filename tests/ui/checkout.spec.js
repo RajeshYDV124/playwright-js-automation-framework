@@ -30,8 +30,10 @@ test.describe('E-Commerce Checkout & Catalog Flows', () => {
     await expect(inventoryPage.cartBadge).toHaveText(String(checkoutData.products.length));
     await inventoryPage.openCart();
 
-    const cartNames = await cartPage.getCartItemNames();
-    expect(cartNames).toEqual(checkoutData.products);
+    await expect(authenticatedPage).toHaveURL(/cart\.html/);
+    await expect(
+      cartPage.page.locator('[data-test="inventory-item-name"]')
+    ).toHaveText(checkoutData.products);
 
     await cartPage.startCheckout();
     await cartPage.fillShippingDetails(checkoutData.customer);

@@ -31,6 +31,7 @@ class InventoryPage extends BasePage {
 
   async openCart() {
     await this.cartLink.click();
+    await this.page.waitForURL('**/cart.html');
   }
 }
 
